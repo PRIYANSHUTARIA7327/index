@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Priyanshu Taria | Portfolio</title>
+    <style>
+        /* Basic Styling */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+
+        header {
+            background-color: #0077b6;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        header p {
+            margin: 5px 0;
+            font-size: 16px;
+        }
+
+        nav {
+            background-color: #023e8a;
+            display: flex;
+            justify-content: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #ffdd00;
+        }
+
+        section {
+            padding: 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #0077b6;
+            border-bottom: 2px solid #0077b6;
+            padding-bottom: 5px;
+        }
+
+        .skills, .projects {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skill, .project {
+            background: white;
+            padding: 15px;
+            flex: 1 1 calc(45% - 10px);
+            border-radius: 8px;
+            box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s;
+        }
+
+        .skill:hover, .project:hover {
+            transform: translateY(-5px);
+        }
+
+        footer {
+            background-color: #0077b6;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        footer a {
+            color: #ffdd00;
+            text-decoration: none;
+            margin: 0 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Priyanshu Taria</h1>
+        <p>B.Tech CSE | Machine Learning Enthusiast | Aspiring Professor</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            Hi! I'm Priyanshu Taria, a final-year B.Tech CSE student at GIET University, Gunupur.
+            I'm passionate about Machine Learning, Data Science, and Quantum Computing, with a
+            strong aspiration to become a professor in Computer Science. I love working on projects
+            related to AI in healthcare.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills">
+            <div class="skill">HTML, CSS, JavaScript</div>
+            <div class="skill">Python, Java, C++</div>
+            <div class="skill">Machine Learning & AI</div>
+            <div class="skill">Quantum Computing (QSVM)</div>
+            <div class="skill">Data Visualization</div>
+            <div class="skill">Google Colab & Jupyter</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="projects">
+            <div class="project">
+                <h3>Breast Cancer Detection (ML + QSVM)</h3>
+                <p>Developed a hybrid ML + QSVM model to classify cancer as benign or malignant using image and CSV datasets.</p>
+            </div>
+            <div class="project">
+                <h3>Skin Disease Detection</h3>
+                <p>Built a CNN-based deep learning model to classify skin diseases with image augmentation techniques.</p>
+            </div>
+            <div class="project">
+                <h3>Automation Testing with Selenium</h3>
+                <p>Performed automated testing on OrangeHRM using Selenium WebDriver and TestNG framework.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:priyanshutaria@example.com">priyanshutaria@example.com</a></p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/priyanshutaria" target="_blank">linkedin.com/in/priyanshutaria</a></p>
+        <p>GitHub: <a href="https://github.com/priyanshutaria" target="_blank">github.com/priyanshutaria</a></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Priyanshu Taria | Made with ❤️ in India</p>
+    </footer>
+
+</body>
+</html>
